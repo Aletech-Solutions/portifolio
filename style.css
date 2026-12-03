@@ -101,7 +101,7 @@ h1,.persona__name{font:900 clamp(3.4rem,5.5vw,5rem)/.84 var(--display);text-tran
 .carousel__track{display:flex;transition:transform .6s var(--ease);touch-action:pan-y}
 .slide{flex:0 0 100%;min-height:clamp(260px,44vh,400px);padding:clamp(24px,4.5vw,56px);display:flex;flex-direction:column;justify-content:space-between;gap:28px}
 .slide__n{font:500 .85rem var(--mono);color:var(--accent);letter-spacing:.08em}
-.slide__w{font:900 clamp(3.4rem,11vw,9rem)/.88 var(--display);text-transform:uppercase;letter-spacing:-.01em;text-wrap:balance}
+.slide__w{font:900 clamp(3rem,8.5vw,7.5rem)/.88 var(--display);text-transform:uppercase;letter-spacing:-.01em;text-wrap:balance}
 .slide__t{max-width:54ch;color:var(--muted);font-size:clamp(1.05rem,1.6vw,1.2rem)}
 .arrow{position:absolute;top:50%;translate:0 -50%;width:48px;height:48px;border:1px solid var(--line-2);background:var(--bg);color:var(--ink);display:grid;place-items:center;cursor:pointer;z-index:2;transition:background .2s,border-color .2s,color .2s,transform .15s}
 .arrow:hover{border-color:var(--accent);color:var(--accent)}
