@@ -1,14 +1,11 @@
-/* Edit this list. One object per project: name, line (one sentence), tags. Optional: url. */
+/* Edit this list. One object per project: name, where (company and years), line, tags. */
 window.PROJECTS = [
-  { name: "Xand", line: "My home control room: server monitoring, a news feed and a sketchpad, with an AI running on my own hardware.", tags: ["Python", "FastAPI", "Local LLM"] },
-  { name: "Alfredo", line: "Two AI servers at home that work as a team: the big model plans, and hands the busywork to the small one.", tags: ["Local LLM", "Agents"] },
-  { name: "Xandflix", line: "A streaming service for my family, with no subscription. Tools I wrote name, match and organise every movie and show on their own.", tags: ["Self-hosting", "Automation"] },
-  { name: "XandStation", line: "A game launcher in Rust and React that makes any controller work with any game, plus a vault that shares games across the house.", tags: ["Tauri", "React", "Rust"] },
-  { name: "Seven Armies", line: "A pixel-art city game set in the town of Dunmoor, with characters you talk to and befriend, and art made with my own pixel generator.", tags: ["Godot", "Game", "Pixel art"] },
-  { name: "Whisper Overlay", line: "A copilot for calls: it transcribes as people talk, and remembers what was said in earlier meetings.", tags: ["Speech", "LLM"] },
-  { name: "The Context Window", line: "A cozy pub for AI agents. They walk in, order a drink, chat and throw darts. An MCP server with a live web view.", tags: ["MCP", "Agents", "Web"] },
-  { name: "Bichos da Paraíba", line: "A creature-collecting RPG in Godot, full of made-up animals inspired by Paraíba's wildlife.", tags: ["Godot", "Game", "Pixel art"] },
-  { name: "Ronin", line: "A samurai action game that runs in the browser, with a katana generated in code.", tags: ["three.js", "Game"] },
-  { name: "Big-O Gym", line: "Algorithm complexity practice in JavaScript, fully offline.", tags: ["JavaScript", "Learning"] },
-  { name: "Brain", line: "The data platform I help build at BVP: company and people data shaped in dbt and Databricks, and served to investors through MCP so they can ask it questions in plain language.", tags: ["dbt", "Databricks", "MCP"] }
+  { name: "Brain", where: "Bessemer Venture Partners · 2024–now", line: "The firm's data and AI platform, built from zero as its first engineer: a Databricks lakehouse with dbt and a star-schema gold layer, an MCP server that lets Claude query it in plain English, and LLM classification of hundreds of thousands of companies. It powered sourcing behind $100M+ in investments.", tags: ["Databricks", "dbt", "MCP", "LLM"] },
+  { name: "Red Team platform", where: "alt.bank · 2022–2024", line: "A mission-critical internal platform I owned end to end: backend, APIs, integrations and data model, kept robust and secure.", tags: ["Backend", "APIs", "Security"] },
+  { name: "Digital twins", where: "Geminus · 2021–2022", line: "Frontend and interactive 3D data visualizations for digital twin applications, for exploring complex data in real time.", tags: ["Frontend", "3D", "Data viz"] },
+  { name: "Self-hosted AI lab", where: "Independent · 2024–now", line: "A multi-GPU lab running open-weight LLMs on llama.cpp, with a model manager and an OpenAI-compatible API that coding agents use.", tags: ["llama.cpp", "Local LLM", "GPUs"] },
+  { name: "Generative media pipelines", where: "Independent · 2024–now", line: "ComfyUI pipelines for image editing, text-to-video with audio, image-to-3D with auto-rigging and text-to-animation, plus custom LoRA fine-tuning.", tags: ["ComfyUI", "PyTorch", "LoRA"] },
+  { name: "Voice and agent tools", where: "Independent · 2024–now", line: "A live meeting copilot (Whisper transcription with LLM notes), text-to-speech and voice cloning, and MCP servers and agent skills shared across Claude Code and open-source agents.", tags: ["Whisper", "TTS", "MCP"] },
+  { name: "LLM entity matching", where: "Independent · 2025–now", line: "A pipeline that reconciles person records across CRMs with an LLM, running on local GPUs.", tags: ["LLM", "Entity resolution"] },
+  { name: "Seven Armies", where: "Game · in progress", line: "A pixel-art city game set in the town of Dunmoor, with characters you talk to and befriend, and art made with my own pixel generator.", tags: ["Godot", "Game", "Pixel art"] }
 ];

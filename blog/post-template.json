@@ -1,0 +1,16 @@
+{
+  "slug": "my-first-post",
+  "title": "My first post",
+  "date": "2026-12-03",
+  "summary": "One or two lines shown in the list on the home page.",
+  "tags": ["notes", "local-ai"],
+  "cover": "blog/images/optional.jpg",
+  "draft": false,
+  "body": [
+    "Paragraph 1. Plain text only; HTML is escaped.",
+    "## A subheading",
+    "Paragraph 2.",
+    "> A quote is a block that starts with > and a space.",
+    "```const code = 'a fenced block';```"
+  ]
+}
