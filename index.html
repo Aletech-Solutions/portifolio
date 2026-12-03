@@ -4,17 +4,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Alexandre Vieira — data engineer and generalist</title>
-<meta name="description" content="Portfolio of Alexandre Vieira (Alexer Keyan, XandAI): self-hosted tools, local AI, games and data platform engineering.">
+<meta name="description" content="Portfolio of Alexandre Vieira (Alexer Keyan, XandAI): data engineer and generalist. Self-hosted tools, local AI and games.">
 <meta name="page-type" content="service">
 <meta name="site-kind" content="other">
-<meta name="theme-color" content="#0b0b0c">
+<meta name="theme-color" content="#0a0a0a">
 <meta property="og:title" content="Alexandre Vieira">
-<meta property="og:description" content="Self-hosted tools, local AI, games and data platform engineering.">
+<meta property="og:description" content="Data engineer and generalist. Self-hosted tools, local AI and games.">
 <meta property="og:type" content="website">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%230b0b0c'/%3E%3Cpath d='M9 23 16 9l7 14' fill='none' stroke='%23f2b45a' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230a0a0a'/%3E%3Cpath d='M16 6v20M6 16h20' stroke='%23ff3b30' stroke-width='3'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=Hanken+Grotesk:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <script>if(!matchMedia("(prefers-reduced-motion: reduce)").matches)document.documentElement.classList.add("m-enter")</script>
 <link rel="stylesheet" href="style.css">
 </head>
@@ -22,82 +22,105 @@
 <header class="nav" id="top">
   <a class="skip" href="#projects">Skip to content</a>
   <div class="nav__in wrap">
-    <a class="nav__brand" href="#top" aria-label="Alexandre Vieira, top of page">AV</a>
+    <a class="nav__brand" href="#top" aria-label="Alexandre Vieira, top of page">AV<span>+</span></a>
     <nav aria-label="Primary">
       <ul>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#ideal">Ideal</a></li>
-        <li><a href="#about">About me</a></li>
+        <li><a href="#projects"><i>01</i>Projects</a></li>
+        <li><a href="#ideal"><i>02</i>Ideal</a></li>
+        <li><a href="#about"><i>03</i>About me</a></li>
       </ul>
     </nav>
   </div>
 </header>
 
-<main>
-  <section class="sec" aria-labelledby="name" data-enter><div class="wrap"><div class="panel hero">
-    <div class="hero__text">
-      <p class="eyebrow">Data engineer and generalist, based in João Pessoa, Brazil. I build software, local AI and self-hosted systems.</p>
-      <h1 id="name">Alexandre<br>Vieira</h1>
-      <ul class="aliases" aria-label="Also known as">
-        <li>Alexer Keyan</li>
-        <li>XandAI</li>
+<main class="frame">
+  <section class="sec hero-sec" aria-labelledby="name" data-enter>
+    <div class="wrap hero">
+      <p class="giant" aria-label="XandAI">XANDAI</p>
+      <div class="persona persona--l">
+        <p class="label">[01]</p>
+        <h1 id="name">Alexandre<br>Vieira</h1>
+        <p class="role">Data engineer · generalist</p>
+        <p class="persona__note">Based in João Pessoa, Brazil. I build software, local AI and self-hosted systems.</p>
+      </div>
+      <div class="hero__photo">
+        <img src="assets/me.jpg" width="1000" height="1000" alt="Black and white side-profile portrait of Alexandre Vieira in dramatic shadow, facing left">
+      </div>
+      <div class="persona persona--r">
+        <p class="label">[02]</p>
+        <p class="persona__name">Alexer<br>Keyan</p>
+        <p class="role">Fantasy writer · game developer</p>
+      </div>
+      <ul class="stats" aria-label="In numbers">
+        <li><b>8</b><span>age I wrote my first code</span></li>
+        <li><b>15</b><span>age of my first engineering job</span></li>
+        <li><b>1st</b><span>engineer ever hired at BVP</span></li>
       </ul>
     </div>
-    <div class="hero__photo">
-      <div class="circle">
-        <img src="assets/me.jpg" width="1000" height="1000" alt="Black and white side-profile portrait of Alexandre Vieira in dramatic shadow">
+  </section>
+
+  <section class="sec" id="projects" aria-labelledby="projects-h">
+    <div class="wrap">
+      <header class="head">
+        <p class="label">[01] Projects</p>
+        <h2 id="projects-h">Projects I worked on</h2>
+        <p class="sub">Things I built because I wanted them to exist. Most of them run at home, on hardware I own.</p>
+      </header>
+      <ol class="rows" id="project-list"></ol>
+    </div>
+  </section>
+
+  <section class="sec ideal" id="ideal" aria-labelledby="ideal-h">
+    <div class="wrap">
+      <header class="head">
+        <p class="label">[02] Ideal</p>
+        <h2 id="ideal-h">Ideal</h2>
+        <p class="sub">What I believe, and what I build for.</p>
+      </header>
+      <div class="carousel" role="region" aria-roledescription="carousel" aria-label="Things I believe in" tabindex="0" id="carousel">
+        <button class="arrow arrow--prev" type="button" aria-label="Previous ideal" id="prev">
+          <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="square"/></svg>
+        </button>
+        <div class="card carousel__panel">
+          <div class="carousel__track" id="track"></div>
+        </div>
+        <button class="arrow arrow--next" type="button" aria-label="Next ideal" id="next">
+          <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="square"/></svg>
+        </button>
+      </div>
+      <p class="carousel__count" id="count" aria-live="polite"></p>
+    </div>
+  </section>
+
+  <section class="sec" id="about" aria-labelledby="about-h">
+    <div class="wrap">
+      <header class="head">
+        <p class="label">[03] About me</p>
+        <h2 id="about-h">You will ask, <em>I will tell.</em></h2>
+        <p class="sub">Pick a question, or ask your own.</p>
+      </header>
+      <div class="chat card">
+        <ul class="chips" id="chips" aria-label="Suggested questions"></ul>
+        <div class="log" id="log" role="log" aria-label="Conversation" tabindex="0"></div>
+        <div class="sr-only" id="announce" aria-live="polite"></div>
+        <form class="ask" id="ask" autocomplete="off">
+          <label class="ask__label" for="q">Your question</label>
+          <span class="ask__prompt" aria-hidden="true">&gt;</span>
+          <input id="q" name="q" type="text" placeholder="Ask me anything…" maxlength="140">
+          <button type="submit">Ask</button>
+        </form>
       </div>
     </div>
-  </div></div></section>
-
-  <section class="sec" id="projects" aria-labelledby="projects-h"><div class="wrap"><div class="panel">
-    <header class="panel__head">
-      <h2 id="projects-h">Projects I worked on</h2>
-      <p class="panel__sub">Things I built because I wanted them to exist. Most of them run at home, on hardware I own.</p>
-    </header>
-    <ol class="projects" id="project-list"></ol>
-  </div></div></section>
-
-  <section class="sec ideal" id="ideal" aria-labelledby="ideal-h"><div class="wrap">
-    <h2 id="ideal-h" class="ideal__title">Ideal</h2>
-    <p class="ideal__sub">What I believe, and what I build for.</p>
-    <div class="carousel" role="region" aria-roledescription="carousel" aria-label="Things I believe in" tabindex="0" id="carousel">
-      <button class="arrow arrow--prev" type="button" aria-label="Previous ideal" id="prev">
-        <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
-      </button>
-      <div class="panel carousel__panel">
-        <div class="carousel__track" id="track"></div>
-      </div>
-      <button class="arrow arrow--next" type="button" aria-label="Next ideal" id="next">
-        <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
-      </button>
-    </div>
-    <p class="carousel__count" id="count" aria-live="polite"></p>
-  </div></section>
-
-  <section class="sec" id="about" aria-labelledby="about-h"><div class="wrap"><div class="panel about">
-    <header class="panel__head">
-      <h2 id="about-h">You will ask,<br><em>I will tell.</em></h2>
-      <p class="panel__sub">Pick a question, or ask your own.</p>
-    </header>
-    <div class="chat">
-      <ul class="chips" id="chips" aria-label="Suggested questions"></ul>
-      <div class="log" id="log" role="log" aria-label="Conversation" tabindex="0"></div>
-      <div class="sr-only" id="announce" aria-live="polite"></div>
-      <form class="ask" id="ask" autocomplete="off">
-        <label class="ask__label" for="q">Your question</label>
-        <input id="q" name="q" type="text" placeholder="Ask me anything…" maxlength="140">
-        <button type="submit">Ask</button>
-      </form>
-    </div>
-  </div></div></section>
+  </section>
 </main>
 
-<footer class="closing foot" id="contact"><div class="wrap foot__in">
-  <p class="foot__ask">Have a problem? Write me.</p>
-  <p><a class="mail" href="mailto:av.souza2018@gmail.com">av.souza2018@gmail.com</a></p>
-  <p class="foot__c">© 2026 Alexandre Vieira</p>
-</div></footer>
+<footer class="closing foot" id="contact">
+  <div class="wrap foot__in">
+    <p class="foot__ask">Have a problem?<br><em>Write me.</em></p>
+    <p><a class="mail" href="mailto:av.souza2018@gmail.com">av.souza2018@gmail.com</a></p>
+    <p class="foot__c">© 2026 Alexandre Vieira</p>
+  </div>
+</footer>
 
 <script src="projects.js"></script>
 <script src="ideals.js"></script>
