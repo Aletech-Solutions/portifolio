@@ -15,16 +15,31 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=Hanken+Grotesk:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<script>if(!matchMedia("(prefers-reduced-motion: reduce)").matches)document.documentElement.classList.add("m-enter")</script>
+<script>(function(){var d=document.documentElement;try{if(matchMedia("(prefers-reduced-motion: reduce)").matches)return;d.classList.add("anim");if(/post\.html/.test(location.pathname))return;if(!sessionStorage.getItem("av-intro"))d.classList.add("intro");setTimeout(function(){d.classList.add("ready");d.classList.remove("intro")},6000)}catch(e){}})()</script>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
+<div class="loader" id="loader" aria-hidden="true">
+  <div class="loader__half loader__half--t"></div>
+  <div class="loader__half loader__half--b"></div>
+  <div class="loader__grid"></div>
+  <div class="loader__marks">
+    <span class="mk" style="--x:8%;--y:14%;--i:0">+</span><span class="mk" style="--x:92%;--y:14%;--i:1">+</span>
+    <span class="mk" style="--x:8%;--y:50%;--i:2">+</span><span class="mk" style="--x:92%;--y:50%;--i:3">+</span>
+    <span class="mk" style="--x:8%;--y:86%;--i:4">+</span><span class="mk" style="--x:92%;--y:86%;--i:5">+</span>
+  </div>
+  <div class="loader__mid">
+    <p class="loader__word"><span style="--i:0">X</span><span style="--i:1">A</span><span style="--i:2">N</span><span style="--i:3">D</span><span style="--i:4">A</span><span style="--i:5">I</span></p>
+    <p class="loader__count"><span id="loader-n">000</span><i>/100</i></p>
+  </div>
+</div>
+
 <header class="nav" id="top">
   <a class="skip" href="#projects">Skip to content</a>
   <div class="nav__in wrap">
     <a class="nav__brand" href="#top" aria-label="Alexandre Vieira, top of page">AV<span>+</span></a>
     <nav aria-label="Primary">
-      <ul>
+      <ul id="navlist">
         <li><a href="#projects"><i>01</i>Projects</a></li>
         <li><a href="#ideal"><i>02</i>Ideal</a></li>
         <li><a href="#about"><i>03</i>About me</a></li>
@@ -59,7 +74,6 @@
         <li><b>8</b><span>age I wrote my first code</span></li>
         <li><b>9+</b><span>years building software</span></li>
         <li><b>$100M+</b><span>in investments powered by my platform</span></li>
-        <li><b>1st</b><span>engineer ever hired at BVP</span></li>
       </ul>
     </div>
   </section>
@@ -143,5 +157,6 @@
 <script src="about.js"></script>
 <script src="app.js"></script>
 <script src="blog.js"></script>
+<script src="motion.js"></script>
 </body>
 </html>
