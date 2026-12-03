@@ -30,7 +30,7 @@
         meta.appendChild(el("span", "project__n", String(i + 1).padStart(2, "0")));
         meta.appendChild(el("span", "project__where", p.date || ""));
         li.appendChild(meta);
-        var h = el("h3"), a = el("a", "post__link", p.title); a.href = "post.html?slug=" + encodeURIComponent(p.slug); h.appendChild(a); li.appendChild(h);
+        var h = el("h3"), a = el("a", "post__link", p.title); a.href = "/blog/" + encodeURIComponent(p.slug) + "/"; h.appendChild(a); li.appendChild(h);
         li.appendChild(el("p", "", p.summary || ""));
         var tags = el("ul", "tags"); tags.setAttribute("aria-label", "Tags");
         (p.tags || []).forEach(function (t) { tags.appendChild(el("li", "", t)); });
@@ -46,7 +46,7 @@
 
   /* single post */
   var art = document.getElementById("post");
-  if (art) {
+  if (art && !art.dataset.static) {
     var slug = new URLSearchParams(location.search).get("slug");
     function notFound() {
       art.textContent = "";

@@ -1,0 +1,15 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "installCommand": "",
+  "buildCommand": "node scripts/build-posts.mjs",
+  "outputDirectory": ".",
+  "redirects": [
+    {
+      "source": "/post.html",
+      "has": [{ "type": "query", "key": "slug", "value": "(?<slug>[a-z0-9-]+)" }],
+      "destination": "/blog/:slug/",
+      "permanent": true
+    }
+  ]
+}
