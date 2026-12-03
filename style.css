@@ -82,6 +82,8 @@ h1,.persona__name{font:900 clamp(3.4rem,5.5vw,5rem)/.84 var(--display);text-tran
 .project__meta{display:flex;flex-direction:column;gap:6px}
 .project__n{font:500 .82rem var(--mono);color:var(--accent)}
 .project__where{font:400 .72rem/1.4 var(--mono);color:var(--muted);text-transform:uppercase;letter-spacing:.04em}
+.project__where span{display:block}
+.project__where span:first-child{color:var(--ink)}
 .project h3{font:800 clamp(1.6rem,2.6vw,2.2rem)/1 var(--display);text-transform:uppercase;letter-spacing:.01em;transition:transform .3s cubic-bezier(.2,0,0,1),color .2s}
 .project p{color:var(--muted);font-size:1rem}
 .tags{display:flex;flex-wrap:wrap;gap:6px;justify-content:flex-end}
