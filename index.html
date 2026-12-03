@@ -28,6 +28,7 @@
         <li><a href="#projects"><i>01</i>Projects</a></li>
         <li><a href="#ideal"><i>02</i>Ideal</a></li>
         <li><a href="#about"><i>03</i>About me</a></li>
+        <li><a href="#blog"><i>04</i>Blog</a></li>
       </ul>
     </nav>
   </div>
@@ -44,7 +45,10 @@
         <p class="persona__note">Based in João Pessoa, Brazil. I build software, local AI and self-hosted systems.</p>
       </div>
       <div class="hero__photo">
-        <img src="assets/me.jpg" width="1000" height="1000" alt="Black and white side-profile portrait of Alexandre Vieira in dramatic shadow, facing left">
+        <picture>
+          <source srcset="assets/me.webp?v=3" type="image/webp">
+          <img src="assets/me.png?v=3" width="1408" height="1600" alt="Alexandre Vieira in profile, black and white">
+        </picture>
       </div>
       <div class="persona persona--r">
         <p class="label">[02]</p>
@@ -53,7 +57,8 @@
       </div>
       <ul class="stats" aria-label="In numbers">
         <li><b>8</b><span>age I wrote my first code</span></li>
-        <li><b>15</b><span>age of my first engineering job</span></li>
+        <li><b>9+</b><span>years building software</span></li>
+        <li><b>$100M+</b><span>in investments powered by my platform</span></li>
         <li><b>1st</b><span>engineer ever hired at BVP</span></li>
       </ul>
     </div>
@@ -64,7 +69,7 @@
       <header class="head">
         <p class="label">[01] Projects</p>
         <h2 id="projects-h">Projects I worked on</h2>
-        <p class="sub">Things I built because I wanted them to exist. Most of them run at home, on hardware I own.</p>
+        <p class="sub">Work I've shipped, at companies and in my own lab.</p>
       </header>
       <ol class="rows" id="project-list"></ol>
     </div>
@@ -112,6 +117,17 @@
       </div>
     </div>
   </section>
+  <section class="sec" id="blog" aria-labelledby="blog-h">
+    <div class="wrap">
+      <header class="head">
+        <p class="label">[04] Blog</p>
+        <h2 id="blog-h">Blog</h2>
+        <p class="sub">Notes on what I build and learn.</p>
+      </header>
+      <ol class="rows" id="post-list" hidden></ol>
+      <div id="post-host"></div>
+    </div>
+  </section>
 </main>
 
 <footer class="closing foot" id="contact">
@@ -126,5 +142,6 @@
 <script src="ideals.js"></script>
 <script src="about.js"></script>
 <script src="app.js"></script>
+<script src="blog.js"></script>
 </body>
 </html>
