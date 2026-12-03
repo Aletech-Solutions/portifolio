@@ -23,7 +23,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,[tabindex]:focus-visibl
 .nav{position:sticky;top:0;z-index:50;background:rgba(10,10,10,.82);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
 .nav__in{height:64px;display:flex;align-items:center;justify-content:space-between}
 .nav__brand{font:800 1.7rem/1 var(--display);letter-spacing:.04em;text-decoration:none;min-height:44px;display:inline-flex;align-items:center}
-.nav__brand span{color:var(--accent);margin-left:2px}
+.nav__brand span{color:var(--accent);margin-left:1px}
 .nav ul{display:flex;gap:2px}
 .nav li a{display:inline-flex;align-items:baseline;gap:6px;min-height:44px;align-items:center;padding:0 12px;color:var(--muted);text-decoration:none;font:500 .82rem var(--mono);letter-spacing:.06em;text-transform:uppercase;transition:color .2s}
 .nav li a i{font-style:normal;color:var(--accent);opacity:.9}
