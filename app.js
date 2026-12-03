@@ -30,7 +30,11 @@
     var li = el("li", "project");
     var meta = el("div", "project__meta");
     meta.appendChild(el("span", "project__n", String(list.children.length + 1).padStart(2, "0")));
-    if (p.where) meta.appendChild(el("span", "project__where", p.where));
+    if (p.where) {
+      var where = el("span", "project__where");
+      p.where.split(" · ").forEach(function (part) { where.appendChild(el("span", "", part)); });
+      meta.appendChild(where);
+    }
     li.appendChild(meta);
     li.appendChild(el("h3", "", p.name));
     li.appendChild(el("p", "", p.line));
