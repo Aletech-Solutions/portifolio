@@ -61,7 +61,7 @@
       document.title = p.title + " — Alexandre Vieira";
       art.textContent = "";
       var head = el("header", "head");
-      head.appendChild(el("p", "label", p.date || ""));
+      head.appendChild(el("p", "label", (p.date || "") + (p.author ? " · " + p.author : "")));
       head.appendChild(el("h1", "post__title", p.title));
       if (p.tags && p.tags.length) { var tg = el("ul", "tags tags--left"); p.tags.forEach(function (t) { tg.appendChild(el("li", "", t)); }); head.appendChild(tg); }
       art.appendChild(head);

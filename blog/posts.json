@@ -1,1 +1,31 @@
-{ "posts": [] }
+{
+  "posts": [
+    {
+      "slug": "about-thinking-machines",
+      "title": "About Thinking Machines",
+      "date": "2026-12-03",
+      "author": "Alexandre Vieira",
+      "summary": "Every time I use AI, I feel uneasy. On automating the things we used to enjoy, and on solving the wrong problems.",
+      "tags": [
+        "ai",
+        "essay"
+      ],
+      "cover": "blog/images/about-thinking-machines.jpg",
+      "draft": false,
+      "body": [
+        "Since the beginning of society, we have searched for comfort and pleasure. That search led us to automation, and automation led us to AI: the idea of off-loading hard and repetitive tasks to a machine. And honestly, enjoying your own laziness is really good. I won't pretend otherwise.",
+        "But every time I use AI, I feel uneasy. Why am I automating something I used to enjoy doing? Some of the work I hand over to a machine today is the same work that used to make me happy. The effort was never the problem. Often, the effort was the point.",
+        "## A peak nobody asked for",
+        "What is the point of this peak in performance if consumption didn't rise to meet it? We can now produce more than ever, faster than ever, but people don't have more time, more attention or more money to take it all in. More output doesn't mean more value. Most of the time, it just means more noise.",
+        "Do we really need 300 different AI apps that tell us to drink water? Or agents that spam our social media feeds? If you stop and think about it, we are automating creativity, the one thing that made the work worth doing, while the hard and boring problems stay exactly where they were.",
+        "## The wrong problem",
+        "We are focusing on the wrong problem. I don't see many AI platforms that are really solving one. Most of them, at this point, seem to be just trying to grab some VC money and get out.",
+        "The ones that are really useful behave so strangely that it's hard to tell whether they want to solve our problems, or whether we are their problem.",
+        "## What I want instead",
+        "I still believe in thinking machines. I build with them every day. But I want them to take the work nobody wants, not the work we love. I want them small enough to run at home, owned by the people who use them, and pointed at real problems: the slow, repetitive ones that steal our time and give nothing back.",
+        "Leave the creativity to us. That's the part worth keeping.",
+        "> Automate the chores. Keep the craft."
+      ]
+    }
+  ]
+}
