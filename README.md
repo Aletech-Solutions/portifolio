@@ -16,4 +16,4 @@ Static site: plain HTML, CSS and JS. No build step, no dependencies (one optiona
 
 ## Swap the photo
 
-Replace `assets/me.jpg` with your photo (square or close to it, face in profile works best). CSS applies `grayscale(1) contrast(1.25)`, so a colour photo turns black and white with strong shadows. Adjust the filter in `.circle img` in `style.css`.
+Replace `assets/me.jpg` with your photo (a black and white profile on a dark background, facing left, works best). CSS applies `grayscale(1) contrast(1.25)`, so a colour photo turns black and white with strong shadows. Adjust the filter in `.circle img` in `style.css`.

@@ -6,11 +6,13 @@
   var list = document.getElementById("project-list");
   (window.PROJECTS || []).forEach(function (p) {
     var li = el("li", "project");
+    li.appendChild(el("span", "project__n", String(list.children.length + 1).padStart(2, "0")));
     li.appendChild(el("h3", "", p.name));
     li.appendChild(el("p", "", p.line));
     var tags = el("ul", "tags"); tags.setAttribute("aria-label", "Tags");
     (p.tags || []).forEach(function (t) { tags.appendChild(el("li", "", t)); });
     li.appendChild(tags);
+    var ar = el("span", "project__go", "→"); ar.setAttribute("aria-hidden", "true"); li.appendChild(ar);
     list.appendChild(li);
   });
 
@@ -73,7 +75,7 @@
     clearTimeout(timer);
     var e = log.querySelector(".empty"); if (e) e.remove();
     log.appendChild(el("div", "msg msg--q", q));
-    var a = el("div", "msg msg--a"), who = el("span", "who", "Alexandre"), body = el("span", "body");
+    var a = el("div", "msg msg--a"), who = el("span", "who", "alexandre"), body = el("span", "body");
     a.appendChild(who); a.appendChild(body); log.appendChild(a);
     var found = match(q), text = found || about.fallback;
     announce.textContent = "";
