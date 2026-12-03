@@ -8,9 +8,13 @@
           n.textContent.split(/(\s+)/).forEach(function (part) {
             if (!part) return;
             if (/^\s+$/.test(part)) { frag.appendChild(document.createTextNode(" ")); return; }
-            var w = document.createElement("span"); w.className = "w"; w.setAttribute("aria-hidden", "true");
-            part.split("").forEach(function (ch) { var s = document.createElement("span"); s.className = "ch"; s.style.setProperty("--c", c++); s.textContent = ch; w.appendChild(s); });
-            frag.appendChild(w);
+            /* a hyphenated word may break after its hyphen ("Techno-" / "democracy") */
+            part.split(/(?<=-)(?=.)/).forEach(function (piece, k) {
+              if (k) frag.appendChild(document.createElement("wbr"));
+              var w = document.createElement("span"); w.className = "w"; w.setAttribute("aria-hidden", "true");
+              piece.split("").forEach(function (ch) { var s = document.createElement("span"); s.className = "ch"; s.style.setProperty("--c", c++); s.textContent = ch; w.appendChild(s); });
+              frag.appendChild(w);
+            });
           });
           node.replaceChild(frag, n);
         } else if (n.nodeType === 1 && n.tagName !== "BR") walk(n);
@@ -57,6 +61,18 @@
     track.appendChild(s);
   });
   var slides = Array.prototype.slice.call(track.children);
+  /* shrink an ideal's word when its longest word is wider than the card (narrow phones) */
+  function fitWords() {
+    slides.forEach(function (s) {
+      var wd = s.querySelector(".slide__w"); wd.style.fontSize = "";
+      var room = wd.clientWidth, widest = 0;
+      Array.prototype.forEach.call(wd.querySelectorAll(".w"), function (w) { widest = Math.max(widest, w.getBoundingClientRect().width); });
+      if (room && widest > room) wd.style.fontSize = (parseFloat(getComputedStyle(wd).fontSize) * room / widest * 0.98).toFixed(1) + "px";
+    });
+  }
+  fitWords();
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(fitWords);
+  var fitT; addEventListener("resize", function () { clearTimeout(fitT); fitT = setTimeout(fitWords, 100); });
   function go(n, instant) {
     idx = (n + ideals.length) % ideals.length;
     track.style.transitionDuration = (instant || reduce.matches) ? "0s" : "";
