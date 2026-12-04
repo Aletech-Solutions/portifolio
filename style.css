@@ -206,6 +206,11 @@ h1,.persona__name{font:900 clamp(3.4rem,5.5vw,5rem)/.84 var(--display);text-tran
 .prose h2{font:800 clamp(1.8rem,3.6vw,2.4rem)/1 var(--display);text-transform:uppercase;margin-top:18px;-webkit-text-fill-color:var(--ink);background:none;color:var(--ink)}
 .prose blockquote{margin:0;padding-left:20px;border-left:2px solid var(--accent);color:var(--muted);font-style:italic}
 .prose pre{margin:0;padding:18px 20px;overflow:auto;background:var(--card);border:1px solid var(--line);font:400 .88rem/1.6 var(--mono)}
+.prose code{font:.85em var(--mono);background:var(--card);border:1px solid var(--line);padding:.1em .4em;white-space:nowrap}
+.prose pre code{font:inherit;background:none;border:0;padding:0;white-space:pre}
+.prose strong{color:var(--ink);font-weight:700}
+.prose__list{margin:0;padding-left:24px;display:flex;flex-direction:column;gap:12px}
+.prose__list li::marker{color:var(--accent);font-family:var(--mono);font-weight:600}
 
 /* motion: ease-out cubic-bezier(.2,0,0,1), transform and opacity only */
 :root{--out:cubic-bezier(.2,0,0,1);--io:cubic-bezier(.7,0,.2,1)}
