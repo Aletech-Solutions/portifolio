@@ -14,14 +14,45 @@ const esc = (s) => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").
 const safeRel = (src) => (typeof src === "string" && /^(?!\w+:|\/\/)[^\s"'<>]+$/.test(src) ? src.replace(/^\/+/, "") : null);
 const imgType = (p) => (/\.png$/i.test(p) ? "image/png" : /\.webp$/i.test(p) ? "image/webp" : "image/jpeg");
 
+// inline formatting: escape everything, then re-open `code`, **bold**, *italic*
+function inline(s) {
+  const out = [];
+  let rest = String(s);
+  while (rest.length) {
+    const m = rest.match(/`([^`]+)`|\*\*([^*]+)\*\*|\*([^*]+)\*/);
+    if (!m) { out.push(esc(rest)); break; }
+    if (m.index > 0) out.push(esc(rest.slice(0, m.index)));
+    if (m[1] !== undefined) out.push(`<code>${esc(m[1])}</code>`);
+    else if (m[2] !== undefined) out.push(`<strong>${esc(m[2])}</strong>`);
+    else out.push(`<em>${esc(m[3])}</em>`);
+    rest = rest.slice(m.index + m[0].length);
+  }
+  return out.join("");
+}
+
 function renderBody(blocks) {
-  return (blocks || []).map((b) => {
-    b = String(b);
-    if (b.startsWith("```")) return `<pre tabindex="0"><code>${esc(b.replace(/^```[^\n]*\n?/, "").replace(/\n?```\s*$/, ""))}</code></pre>`;
-    if (b.startsWith("## ")) return `<h2>${esc(b.slice(3))}</h2>`;
-    if (b.startsWith("> ")) return `<blockquote>${esc(b.slice(2))}</blockquote>`;
-    return `<p>${esc(b)}</p>`;
-  }).join("\n        ");
+  const rows = [];
+  let list = null;
+  const flush = () => { if (list) { rows.push(list); list = null; } };
+  for (let raw of blocks || []) {
+    raw = String(raw);
+    const li = raw.match(/^(\d+|[a-z]|[ivx]+)\.\s+(.*)$/i);
+    if (li) {
+      if (!list || list.ordered !== Boolean(li[1])) { flush(); list = { ordered: Boolean(li[1]), items: [] }; }
+      list.items.push(li[2]);
+      continue;
+    }
+    flush();
+    if (raw.startsWith("```")) rows.push(`<pre tabindex="0"><code>${esc(raw.replace(/^```[^\n]*\n?/, "").replace(/\n?```\s*$/, ""))}</code></pre>`);
+    else if (raw.startsWith("## ")) rows.push(`<h2>${esc(raw.slice(3))}</h2>`);
+    else if (raw.startsWith("> ")) rows.push(`<blockquote>${inline(raw.slice(2))}</blockquote>`);
+    else rows.push(`<p>${inline(raw)}</p>`);
+  }
+  flush();
+  return rows.map((r) =>
+    typeof r === "string" ? r
+      : `<${r.ordered ? "ol" : "ul"} class="prose__list">${r.items.map((i) => `<li>${inline(i)}</li>`).join("")}</${r.ordered ? "ol" : "ul"}>`
+  ).join("\n        ");
 }
 
 function imageSize(file) {
