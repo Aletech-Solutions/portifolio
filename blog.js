@@ -70,7 +70,9 @@
       var body = el("div", "prose");
       (p.body || []).forEach(function (b) {
         b = String(b);
-        if (b.indexOf("```") === 0) { var pre = el("pre"), code = el("code", "", b.replace(/^```[^\n]*\n?/, "").replace(/\n?```\s*$/, "")); pre.appendChild(code); pre.tabIndex = 0; body.appendChild(pre); }
+        var mi = b.match(/^!\[([^\]]*)\]\(([^)\s]+)\)(?:\s*\|\s*(.*))?$/);
+        if (mi && safeImg(mi[2])) { var fg = el("figure", "prose__fig"), fi = el("img"); fi.src = mi[2].replace(/^\/*/, "/"); fi.alt = mi[1]; fi.loading = "lazy"; fg.appendChild(fi); if (mi[3]) fg.appendChild(el("figcaption", "", mi[3])); body.appendChild(fg); }
+        else if (b.indexOf("```") === 0) { var pre = el("pre"), code = el("code", "", b.replace(/^```[^\n]*\n?/, "").replace(/\n?```\s*$/, "")); pre.appendChild(code); pre.tabIndex = 0; body.appendChild(pre); }
         else if (b.indexOf("## ") === 0) body.appendChild(el("h2", "", b.slice(3)));
         else if (b.indexOf("> ") === 0) body.appendChild(el("blockquote", "", b.slice(2)));
         else body.appendChild(el("p", "", b));
