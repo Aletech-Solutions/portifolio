@@ -120,7 +120,7 @@
         "9. **Play together.** LAN co-op, so a friend can join your world.",
         "![The Guide and the map](blog/images/seven-armies/guide.jpg) | The map, the journal and the Guide.",
         "![Controller prompts on the HUD](blog/images/seven-armies/controller.jpg) | With a controller, every prompt shows the right button.",
-        "![The death bag on the map](blog/images/seven-armies/death-bag.jpg) | After a fall: your bag is waiting for you, and the map knows where.",
+        "![The death bag on the map](blog/images/seven-armies/death-bag.jpg) | After a fall, your bag waits where you fell, and the minimap marks it.",
         "There is also an optional Smart NPCs mode: a small local AI model, running on your own machine, that lets you ask the townsfolk about the lore of the world. No cloud, no account. It only knows what the town knows.",
         "## Why I am making it",
         "I like games where the world keeps living when you are not looking at it. Where the fight is only half of the game, and the other half is the people. Seven Armies is that game for me. It runs on Windows, Linux, and even on a small handheld console.",
