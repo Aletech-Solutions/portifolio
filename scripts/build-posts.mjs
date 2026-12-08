@@ -43,7 +43,11 @@ function renderBody(blocks) {
       continue;
     }
     flush();
-    if (raw.startsWith("```")) rows.push(`<pre tabindex="0"><code>${esc(raw.replace(/^```[^\n]*\n?/, "").replace(/\n?```\s*$/, ""))}</code></pre>`);
+    const img = raw.match(/^!\[([^\]]*)\]\(([^)\s]+)\)(?:\s*\|\s*(.*))?$/);
+    if (img && safeRel(img[2])) {
+      const src = safeRel(img[2]), sz = imageSize(join(ROOT, src));
+      rows.push(`<figure class="prose__fig"><img src="/${esc(src)}" alt="${esc(img[1])}" loading="lazy"${sz ? ` width="${sz.w}" height="${sz.h}"` : ""}>${img[3] ? `<figcaption>${inline(img[3])}</figcaption>` : ""}</figure>`);
+    } else if (raw.startsWith("```")) rows.push(`<pre tabindex="0"><code>${esc(raw.replace(/^```[^\n]*\n?/, "").replace(/\n?```\s*$/, ""))}</code></pre>`);
     else if (raw.startsWith("## ")) rows.push(`<h2>${esc(raw.slice(3))}</h2>`);
     else if (raw.startsWith("> ")) rows.push(`<blockquote>${inline(raw.slice(2))}</blockquote>`);
     else rows.push(`<p>${inline(raw)}</p>`);
