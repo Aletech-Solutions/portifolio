@@ -126,6 +126,35 @@
         "I like games where the world keeps living when you are not looking at it. Where the fight is only half of the game, and the other half is the people. Seven Armies is that game for me. It runs on Windows, Linux, and even on a small handheld console.",
         "> A war outside the walls, and a friend waiting for you at the well."
       ]
+    },
+    {
+      "slug": "the-lab-and-the-gate",
+      "title": "The Lab and the Gate",
+      "date": "2026-12-09",
+      "author": "Alexandre Vieira",
+      "summary": "Microsoft asks governments to be able to halt frontier AI releases, while open weights keep closing the gap. The labs want the gate. I want the lab.",
+      "tags": [
+        "ai",
+        "local-llm",
+        "open-source"
+      ],
+      "cover": "blog/images/the-lab-and-the-gate.jpg",
+      "draft": false,
+      "body": [
+        "This week the big AI companies had two very different news cycles. Microsoft said AI is \"veering off course\" and \"will not save itself\", and asked governments for the power to halt frontier AI releases, plus bank-style identity checks for anyone renting cloud compute. Brad Smith told the BBC the world is on \"borrowed time\". At the same time, Anthropic tightened the safeguards around its own models so Claude cannot be used to advance methods that break cryptography. Last week the NSA issued a warning that recent findings by leading AI labs could pose \"a significant threat\" to digital systems.",
+        "And in the middle of all this, the UK AI Security Institute published its cyber range results: Kimi K3.1 Pro, an open weight model from Moonshot AI, now performs comparably to Claude Mythos 5 on offensive cyber tasks. The first open weight model to reach that level. The institute estimates the gap between open and closed models at four to seven months, down from six to ten through most of 2025.",
+        "## The gate",
+        "Read Microsoft's request carefully. It is not \"regulate AI companies\". It is \"give the state a button that stops releases\", and \"make cloud compute look like a bank, with know-your-customer checks on who rents a GPU\". The company that sells the most access to frontier models is the one asking for a gate at the door. When the people building the technology ask for permission structures, you have to ask who the gate is for. My guess: it is not for us. A release button in the hands of governments, and identity checks on every GPU rental, mostly decide which individuals and small teams get to run the frontier at all. The companies with the deepest pockets will always find a way through.",
+        "I am not saying the risks are fake. I take the cryptography warnings seriously. But notice what the safeguards actually are: terms of service, usage policies, and trust that a company will keep its own model locked away. Once a model is released with open weights, its safeguards can be removed and it cannot be recalled. The gate does not hold. It only delays.",
+        "## The lab",
+        "Meanwhile, in the same week, MiniMax open-sourced MFlashKV. It lets GPU kernels read and write NVMe SSD blocks directly, so the KV cache of a long-context model can live on cheap SSDs instead of expensive HBM. In their tests the SSD-backed cache matched the all-HBM baseline on tokens per second, at about 99% lower cost per gigabyte. Their words: greater intelligence does not have to depend on more, and more expensive, hardware.",
+        "This is the part of the industry I believe in. Not the release announcements, but the engineering that makes models run on hardware normal people already own. Qwen 4 runs on a 12 GB card in my homelab at 40 tokens per second. I wrote about it not long ago. Every trick like MFlashKV, every quantization, every sparse attention scheme that moves memory off the most expensive silicon, is a step toward AI that lives at home instead of in a data center you rent by the hour.",
+        "The open weight models getting stronger while the closed ones ask for gates tells you where the power is actually going. It is not going to governments. It is going to everyone with a GPU and patience.",
+        "## What I want",
+        "I want the lab, not the gate. Models small enough to run at home, owned by the people who use them, pointed at real problems. And yes, that includes the dangerous capabilities. The answer to risky AI is not a permission slip. It is defenders with the same tools as attackers, running on their own hardware, able to inspect what they run.",
+        "The labs will keep asking for borrowed time. I would rather build it myself.",
+        "> Automate the chores. Keep the craft. And keep the keys."
+      ]
     }
   ]
 }
