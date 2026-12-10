@@ -190,6 +190,34 @@
         "Clone it, point it at your GPU, and tell me what you make: [github.com/Aletech-Solutions/dsh-generative](https://github.com/Aletech-Solutions/dsh-generative).",
         "> Own the model. Keep the machine. Make something real."
       ]
+    },
+    {
+      "slug": "the-machine-that-watches",
+      "title": "The Machine That Watches",
+      "date": "2026-12-10",
+      "author": "Alexandre Vieira",
+      "summary": "OpenAI now pauses accounts and ends conversations it does not like. Character.ai wants to sell your chats. Meanwhile a homelabber built 25TB for $385. The machine watches; you own.",
+      "tags": [
+        "ai",
+        "privacy",
+        "self-host"
+      ],
+      "cover": "blog/images/the-machine-that-watches.jpg",
+      "draft": false,
+      "body": [
+        "This week OpenAI announced new safeguards for ChatGPT. When a conversation shows \"persistent and concerning interest in violence\", the model can now end the exchange, hide it from the user, and pause the account. The company says accounts with the protections sent 43 percent fewer messages flagged as risky. The announcement landed a day after lawsuits over a mass shooting in Canada detailed thousands of messages between ChatGPT and the suspected shooter, who evaded refusals by pressing regenerate.",
+        "I want to be careful here, because the intent is not obviously bad. A machine that notices someone spiraling and stops the conversation might save a life. But look at what the mechanism actually is. The conversation is ended, and then it is \"no longer accessible to the user\". Your words, your questions, your spiral, all gone, decided by a system you cannot inspect. And in the same week, Character.ai announced it wants to sell millions of user chats to the highest bidder.",
+        "## The machine watches",
+        "Put those two stories side by side and the pattern is not hard to see. The machine reads everything you say. It decides what is acceptable. It can end the conversation, hide the record, and pause your access. And the record of what you said is itself an asset to be sold. We built systems that listen, judge, and monetize, and then we act surprised when people stop telling the truth into them.",
+        "I am not saying OpenAI should not intervene when someone is about to hurt themselves or others. I am saying the intervention should not double as censorship and data collection. Those are three different things wearing one shirt. A safety system that also deletes your history and feeds your words to a bidder is not a safety system. It is a cage with a marketing budget.",
+        "## The machine at home",
+        "Now look at the other end of the week. A homelabber on Tom's Hardware spent two years scavenging eBay and local markets and built a 25TB home server for under $385. Media, backups, games, all of it on his own disk. No subscription, no terms of service, no pixel phoning LinkedIn with your file names the way Backblaze got caught doing.",
+        "That is the whole argument in one sentence. The same week the cloud decided your conversations are its property to end and sell, someone with a soldering iron and patience built a machine that answers only to him. The tools to own your computing have never been cheaper. A 12 GB GPU runs a 35B model at 40 tokens per second. I wrote about it not long ago. The barrier is not money anymore. The barrier is the habit of renting.",
+        "## What I want",
+        "I want machines that watch out for me, not machines that watch me. There is a difference, and it is ownership. When the model runs at home, the intervention can still happen, the conversation can still be stopped, but the record stays mine, the judgment stays auditable, and nobody sells my words to a bidder. Safety without ownership is just supervision with extra steps.",
+        "The labs will keep building the machine that watches. I will keep building the machine at home.",
+        "> Your words are yours. Keep them where you can read them."
+      ]
     }
   ]
 }
