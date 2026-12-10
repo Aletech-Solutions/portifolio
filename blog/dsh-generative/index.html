@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en" data-type="service">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A Generative Studio on My Own GPU — Alexandre Vieira</title>
+<meta name="description" content="Images, video with sound, music, voices and 3D, all from one page on my own GPU. No credits, no cloud. Now open source: dsh-generative.">
+<meta name="author" content="Alexandre Vieira">
+<link rel="canonical" href="https://www.xandai.org/blog/dsh-generative/">
+<meta property="og:site_name" content="Alexandre Vieira">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://www.xandai.org/blog/dsh-generative/">
+<meta property="og:title" content="A Generative Studio on My Own GPU">
+<meta property="og:description" content="Images, video with sound, music, voices and 3D, all from one page on my own GPU. No credits, no cloud. Now open source: dsh-generative.">
+<meta property="og:image" content="https://www.xandai.org/blog/images/dsh-generative.jpg">
+<meta property="og:image:secure_url" content="https://www.xandai.org/blog/images/dsh-generative.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1320">
+<meta property="og:image:height" content="742">
+<meta property="og:image:alt" content="The Generative page: model cards and a prompt on the left, a gallery of finished images and songs on the right.">
+<meta property="article:published_time" content="2026-12-10">
+<meta property="article:author" content="Alexandre Vieira">
+<meta property="article:tag" content="ai">
+<meta property="article:tag" content="open-source">
+<meta property="article:tag" content="local-llm">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="A Generative Studio on My Own GPU">
+<meta name="twitter:description" content="Images, video with sound, music, voices and 3D, all from one page on my own GPU. No credits, no cloud. Now open source: dsh-generative.">
+<meta name="twitter:image" content="https://www.xandai.org/blog/images/dsh-generative.jpg">
+<meta name="page-type" content="service">
+<meta name="site-kind" content="other">
+<meta name="theme-color" content="#0a0a0a">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230a0a0a'/%3E%3Cpath d='M16 6v20M6 16h20' stroke='%23ff3b30' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=Hanken+Grotesk:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<script>(function(){var d=document.documentElement;try{if(matchMedia("(prefers-reduced-motion: reduce)").matches)return;d.classList.add("anim");if(/post\.html|\/blog\//.test(location.pathname))return;if(!sessionStorage.getItem("av-intro"))d.classList.add("intro");setTimeout(function(){d.classList.add("ready");d.classList.remove("intro")},6000)}catch(e){}})()</script>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="nav" id="top">
+  <a class="skip" href="#post">Skip to content</a>
+  <div class="nav__in wrap">
+    <a class="nav__brand" href="/" aria-label="Alexandre Vieira, top of page">Xand<span>AI</span></a>
+    <nav aria-label="Primary">
+      <ul id="navlist">
+        <li><a href="/#projects"><i>01</i>Projects</a></li>
+        <li><a href="/#ideal"><i>02</i>Ideal</a></li>
+        <li><a href="/#about"><i>03</i>About me</a></li>
+        <li><a href="/#blog"><i>04</i>Blog</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main class="frame">
+  <section class="sec">
+    <div class="wrap post-wrap">
+      <a class="back" href="/#blog">← All posts</a>
+      <article id="post" data-static="1">
+      <header class="head">
+        <p class="label">2026-12-10 · Alexandre Vieira</p>
+        <h1 class="post__title">A Generative Studio on My Own GPU</h1>
+        <ul class="tags tags--left"><li>ai</li><li>open-source</li><li>local-llm</li></ul>
+      </header>
+      <img class="post__cover" src="/blog/images/dsh-generative.jpg" alt="The Generative page: model cards and a prompt on the left, a gallery of finished images and songs on the right." width="1320" height="742">
+      <div class="prose">
+        <p>The paid generative studios are beautiful. You pick a model, write a prompt, press a button, and a video comes back. Then you look at the price per credit, and at the terms that say what they can do with your uploads. Every image you make is rented. I wanted the same experience, but on a machine I own.</p>
+        <p>So I built it. <strong>dsh-generative</strong> is a plugin for the dsh web UI that adds a Generative page next to the chat. It drives a ComfyUI server that you run yourself, on your own GPU. There are no cloud APIs, no credits, and nothing leaves your network. Today I made it public, under the MIT license: <a href="https://github.com/Aletech-Solutions/dsh-generative" rel="noopener" target="_blank">github.com/Aletech-Solutions/dsh-generative</a>.</p>
+        <h2>What it makes</h2>
+        <p>There are fourteen tools in four tabs. <strong>Image</strong>: Krea 2 Turbo for fast stylised pictures, Qwen-Image 2.1 to edit photos and write legible text, SeedVR2 to upscale, and a background remover. <strong>Video</strong>: MiniMax H3 for text to video, image to video and reference to video, and every clip comes <strong>with its own audio</strong>. <strong>Audio</strong>: ACE-Step for songs with lyrics, Kokoro for a quick voice, Qwen3-TTS to clone a voice from a sample, and Fish Drama 3 for acted dialogue. <strong>3D</strong>: TripoSplat turns a prompt or an image into a mesh.</p>
+        <p>You only need the models for the tools you use. If a model is missing, that one tool fails with ComfyUI's own error, and the rest keep working.</p>
+        <figure class="prose__fig"><img src="/blog/images/dsh-generative/progress.jpg" alt="Jobs in the queue with live progress" loading="lazy" width="1320" height="960"><figcaption>Jobs show their place in the queue, then every ComfyUI step live, with time left.</figcaption></figure>
+        <h2>The parts I care about</h2>
+        <p>The <strong>Enhance</strong> button sends your prompt to a local LLM, the same llama.cpp server I already run at home. It looks at your reference images and writes the prompt in the format each model actually wants. H3 gets its block format, Qwen gets an edit instruction, and the music model gets style tags plus lyrics. You write one line in plain words, and the model does the boring part.</p>
+        <p>Results land in a gallery you can filter, favourite, reuse and download. You can drag a finished image into the next tool, so a picture becomes a video, and a video gets upscaled. And every file is copied to a folder on your own disk, so nothing disappears when ComfyUI cleans its outputs.</p>
+        <figure class="prose__fig"><img src="/blog/images/dsh-generative/viewer.jpg" alt="A finished 3D result open in the viewer" loading="lazy" width="1320" height="960"><figcaption>Open a result to see its files and settings, then send it to the next tool.</figcaption></figure>
+        <figure class="prose__fig"><img src="/blog/images/dsh-generative/audio.jpg" alt="The Audio tab with finished songs" loading="lazy" width="1320" height="960"><figcaption>Music, voices and dialogue in the Audio tab.</figcaption></figure>
+        <h2>What you need</h2>
+        <p>A ComfyUI server on a machine with an NVIDIA GPU. It can be the same computer as dsh, or another one on your network. I built and tested everything on an RTX 5060 Ti with 16 GB of VRAM and 64 GB of RAM. Images, music, upscaling and 3D are comfortable on 12 to 16 GB. The H3 video tools want 16 GB of VRAM and about 32 GB of system RAM.</p>
+        <p>The README walks you through the whole setup: installing ComfyUI, starting it so dsh can reach it, the four custom node packs, and every model file with its folder and size. One warning I repeat there on purpose: ComfyUI has no login. Keep it on a network you trust, and never open it to the internet.</p>
+        <h2>Why I built it</h2>
+        <p>The hardware is already in our houses. A card that costs less than a console can make a short film with sound, a song with my lyrics, and a 3D model of a character I drew. What was missing was a good front door. The paid studios have one. The open models deserve one too.</p>
+        <p>Clone it, point it at your GPU, and tell me what you make: <a href="https://github.com/Aletech-Solutions/dsh-generative" rel="noopener" target="_blank">github.com/Aletech-Solutions/dsh-generative</a>.</p>
+        <blockquote>Own the model. Keep the machine. Make something real.</blockquote>
+      </div>
+    </article>
+    </div>
+  </section>
+</main>
+
+<footer class="closing foot" id="contact">
+  <div class="wrap foot__in">
+    <p class="foot__ask">Have a problem?<br><em>Write me.</em></p>
+    <p><a class="mail" href="mailto:av.souza2018@gmail.com">av.souza2018@gmail.com</a></p>
+    <p class="foot__c">© 2026 Alexandre Vieira</p>
+  </div>
+</footer>
+
+<script src="/blog.js"></script>
+<script src="/motion.js"></script>
+</body>
+</html>

@@ -14,17 +14,18 @@ const esc = (s) => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").
 const safeRel = (src) => (typeof src === "string" && /^(?!\w+:|\/\/)[^\s"'<>]+$/.test(src) ? src.replace(/^\/+/, "") : null);
 const imgType = (p) => (/\.png$/i.test(p) ? "image/png" : /\.webp$/i.test(p) ? "image/webp" : "image/jpeg");
 
-// inline formatting: escape everything, then re-open `code`, **bold**, *italic*
+// inline formatting: escape everything, then re-open `code`, **bold**, *italic*, [text](https://...)
 function inline(s) {
   const out = [];
   let rest = String(s);
   while (rest.length) {
-    const m = rest.match(/`([^`]+)`|\*\*([^*]+)\*\*|\*([^*]+)\*/);
+    const m = rest.match(/`([^`]+)`|\*\*([^*]+)\*\*|\*([^*]+)\*|\[([^\]]+)\]\((https:\/\/[^)\s"<>]+)\)/);
     if (!m) { out.push(esc(rest)); break; }
     if (m.index > 0) out.push(esc(rest.slice(0, m.index)));
     if (m[1] !== undefined) out.push(`<code>${esc(m[1])}</code>`);
     else if (m[2] !== undefined) out.push(`<strong>${esc(m[2])}</strong>`);
-    else out.push(`<em>${esc(m[3])}</em>`);
+    else if (m[3] !== undefined) out.push(`<em>${esc(m[3])}</em>`);
+    else out.push(`<a href="${esc(m[5])}" rel="noopener" target="_blank">${esc(m[4])}</a>`);
     rest = rest.slice(m.index + m[0].length);
   }
   return out.join("");
