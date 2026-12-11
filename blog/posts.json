@@ -218,6 +218,34 @@
         "The labs will keep building the machine that watches. I will keep building the machine at home.",
         "> Your words are yours. Keep them where you can read them."
       ]
+    },
+    {
+      "slug": "the-trace-act-and-the-ark",
+      "title": "The TRACE Act and the Ark",
+      "date": "2026-12-11",
+      "author": "Alexandre Vieira",
+      "summary": "Two bills would make you register to run an open model. Meanwhile someone built an unstoppable archive of them on BitTorrent. The state wants a ledger; the community wants a swarm.",
+      "tags": [
+        "ai",
+        "open-source",
+        "self-host"
+      ],
+      "cover": "blog/images/the-trace-act-and-the-ark.jpg",
+      "draft": false,
+      "body": [
+        "On December 9, two members of Congress announced the TRACE Act. On paper it is a response to Chinese hackers using AI. Read the draft and it is something else. Platforms like Hugging Face and GitHub would have to register users of covered models. The definition of a \"foreign entity of concern\" sweeps in any entity under the jurisdiction of a covered country, and China is one. Derivatives expressly include fine-tunes, distillations, mergers and quantizations. Quantizing a Chinese model into GGUF does not break the link. Running a Qwen derivative on your own hardware does not break the link either.",
+        "The same week, Anthropic's CEO has been pushing for open LLMs to be restricted, and Hugging Face's own November report says Chinese labs produce a majority of the Hub's most-liked open models, with Qwen alone carrying more than 180,000 derivatives. The company that sells the closed frontier wants the open one regulated out of reach. The lawmakers announcing the bill have documented connections to that company. I am not saying every person who votes for this is bought. I am saying the structure of the bill tells you who wrote it.",
+        "## The ledger",
+        "What does registration actually buy? A ledger of who runs what. Every download of a Qwen GGUF, every fine-tune, every quantization, tied to a name. Hugging Face recorded 39.6 million monthly GGUF downloads for Qwen this summer, against 20.8 million for Gemma and 7.5 million for Llama. Those are not hackers. Those are homelabbers, students, indie developers, small companies in countries that cannot afford a frontier API bill. A registration requirement does not stop a determined actor. It stops the 39 million.",
+        "This is the same move as last week's know-your-customer proposals for cloud compute, with a different coat of paint. The gate keeps widening. First it was the model release button. Now it is your library. The stated enemy is foreign hacking. The actual effect is that ordinary people need permission to own their tools.",
+        "## The ark",
+        "And then, the same week, someone built the answer. OpenFace is an MIT-licensed archive for open-source AI models: BitTorrent v2 swarms, HTTP WebSeeds, drop-in HF_ENDPOINT mirrors, Merkle-verified hashes, zero central storage. Not a company, not a product, not a Hugging Face rival. An archive nobody controls and anyone can mirror. You run a seeder, point it at your spare disk, and it replicates the models with the fewest active copies automatically. They call the healthiest archives immortal: ten or more seeders and the model outlives any platform.",
+        "That is what ownership looks like when the state builds ledgers. Not a permission slip. A swarm. You cannot subpoena a torrent. You cannot register a mirror that does not exist yet, because anyone can start one tomorrow. The open weights are already downloaded 39 million times a month. The only question is whether the copies live in one company's data center or in ten thousand homes.",
+        "## What I want",
+        "I want the ark, not the ledger. Models that survive because people seed them, not because a platform allows them. And yes, that includes the models with uncomfortable capabilities. The answer to dangerous weights is not a registration form. It is defenders who can still run the weights after the platforms are gone.",
+        "The TRACE Act wants your name on every download. The swarm wants nothing from you but disk space.",
+        "> Keep the weights. Seed the swarm."
+      ]
     }
   ]
 }
