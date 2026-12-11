@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en" data-type="service">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The TRACE Act and the Ark — Alexandre Vieira</title>
+<meta name="description" content="Two bills would make you register to run an open model. Meanwhile someone built an unstoppable archive of them on BitTorrent. The state wants a ledger; the community wants a swarm.">
+<meta name="author" content="Alexandre Vieira">
+<link rel="canonical" href="https://www.xandai.org/blog/the-trace-act-and-the-ark/">
+<meta property="og:site_name" content="Alexandre Vieira">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://www.xandai.org/blog/the-trace-act-and-the-ark/">
+<meta property="og:title" content="The TRACE Act and the Ark">
+<meta property="og:description" content="Two bills would make you register to run an open model. Meanwhile someone built an unstoppable archive of them on BitTorrent. The state wants a ledger; the community wants a swarm.">
+<meta property="og:image" content="https://www.xandai.org/blog/images/the-trace-act-and-the-ark.jpg">
+<meta property="og:image:secure_url" content="https://www.xandai.org/blog/images/the-trace-act-and-the-ark.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1536">
+<meta property="og:image:height" content="864">
+<meta property="og:image:alt" content="The TRACE Act and the Ark">
+<meta property="article:published_time" content="2026-12-11">
+<meta property="article:author" content="Alexandre Vieira">
+<meta property="article:tag" content="ai">
+<meta property="article:tag" content="open-source">
+<meta property="article:tag" content="self-host">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="The TRACE Act and the Ark">
+<meta name="twitter:description" content="Two bills would make you register to run an open model. Meanwhile someone built an unstoppable archive of them on BitTorrent. The state wants a ledger; the community wants a swarm.">
+<meta name="twitter:image" content="https://www.xandai.org/blog/images/the-trace-act-and-the-ark.jpg">
+<meta name="page-type" content="service">
+<meta name="site-kind" content="other">
+<meta name="theme-color" content="#0a0a0a">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230a0a0a'/%3E%3Cpath d='M16 6v20M6 16h20' stroke='%23ff3b30' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=Hanken+Grotesk:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<script>(function(){var d=document.documentElement;try{if(matchMedia("(prefers-reduced-motion: reduce)").matches)return;d.classList.add("anim");if(/post\.html|\/blog\//.test(location.pathname))return;if(!sessionStorage.getItem("av-intro"))d.classList.add("intro");setTimeout(function(){d.classList.add("ready");d.classList.remove("intro")},6000)}catch(e){}})()</script>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="nav" id="top">
+  <a class="skip" href="#post">Skip to content</a>
+  <div class="nav__in wrap">
+    <a class="nav__brand" href="/" aria-label="Alexandre Vieira, top of page">Xand<span>AI</span></a>
+    <nav aria-label="Primary">
+      <ul id="navlist">
+        <li><a href="/#projects"><i>01</i>Projects</a></li>
+        <li><a href="/#ideal"><i>02</i>Ideal</a></li>
+        <li><a href="/#about"><i>03</i>About me</a></li>
+        <li><a href="/#blog"><i>04</i>Blog</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main class="frame">
+  <section class="sec">
+    <div class="wrap post-wrap">
+      <a class="back" href="/#blog">← All posts</a>
+      <article id="post" data-static="1">
+      <header class="head">
+        <p class="label">2026-12-11 · Alexandre Vieira</p>
+        <h1 class="post__title">The TRACE Act and the Ark</h1>
+        <ul class="tags tags--left"><li>ai</li><li>open-source</li><li>self-host</li></ul>
+      </header>
+      <img class="post__cover" src="/blog/images/the-trace-act-and-the-ark.jpg" alt="" width="1536" height="864">
+      <div class="prose">
+        <p>On December 9, two members of Congress announced the TRACE Act. On paper it is a response to Chinese hackers using AI. Read the draft and it is something else. Platforms like Hugging Face and GitHub would have to register users of covered models. The definition of a &quot;foreign entity of concern&quot; sweeps in any entity under the jurisdiction of a covered country, and China is one. Derivatives expressly include fine-tunes, distillations, mergers and quantizations. Quantizing a Chinese model into GGUF does not break the link. Running a Qwen derivative on your own hardware does not break the link either.</p>
+        <p>The same week, Anthropic's CEO has been pushing for open LLMs to be restricted, and Hugging Face's own November report says Chinese labs produce a majority of the Hub's most-liked open models, with Qwen alone carrying more than 180,000 derivatives. The company that sells the closed frontier wants the open one regulated out of reach. The lawmakers announcing the bill have documented connections to that company. I am not saying every person who votes for this is bought. I am saying the structure of the bill tells you who wrote it.</p>
+        <h2>The ledger</h2>
+        <p>What does registration actually buy? A ledger of who runs what. Every download of a Qwen GGUF, every fine-tune, every quantization, tied to a name. Hugging Face recorded 39.6 million monthly GGUF downloads for Qwen this summer, against 20.8 million for Gemma and 7.5 million for Llama. Those are not hackers. Those are homelabbers, students, indie developers, small companies in countries that cannot afford a frontier API bill. A registration requirement does not stop a determined actor. It stops the 39 million.</p>
+        <p>This is the same move as last week's know-your-customer proposals for cloud compute, with a different coat of paint. The gate keeps widening. First it was the model release button. Now it is your library. The stated enemy is foreign hacking. The actual effect is that ordinary people need permission to own their tools.</p>
+        <h2>The ark</h2>
+        <p>And then, the same week, someone built the answer. OpenFace is an MIT-licensed archive for open-source AI models: BitTorrent v2 swarms, HTTP WebSeeds, drop-in HF_ENDPOINT mirrors, Merkle-verified hashes, zero central storage. Not a company, not a product, not a Hugging Face rival. An archive nobody controls and anyone can mirror. You run a seeder, point it at your spare disk, and it replicates the models with the fewest active copies automatically. They call the healthiest archives immortal: ten or more seeders and the model outlives any platform.</p>
+        <p>That is what ownership looks like when the state builds ledgers. Not a permission slip. A swarm. You cannot subpoena a torrent. You cannot register a mirror that does not exist yet, because anyone can start one tomorrow. The open weights are already downloaded 39 million times a month. The only question is whether the copies live in one company's data center or in ten thousand homes.</p>
+        <h2>What I want</h2>
+        <p>I want the ark, not the ledger. Models that survive because people seed them, not because a platform allows them. And yes, that includes the models with uncomfortable capabilities. The answer to dangerous weights is not a registration form. It is defenders who can still run the weights after the platforms are gone.</p>
+        <p>The TRACE Act wants your name on every download. The swarm wants nothing from you but disk space.</p>
+        <blockquote>Keep the weights. Seed the swarm.</blockquote>
+      </div>
+    </article>
+    </div>
+  </section>
+</main>
+
+<footer class="closing foot" id="contact">
+  <div class="wrap foot__in">
+    <p class="foot__ask">Have a problem?<br><em>Write me.</em></p>
+    <p><a class="mail" href="mailto:av.souza2018@gmail.com">av.souza2018@gmail.com</a></p>
+    <p class="foot__c">© 2026 Alexandre Vieira</p>
+  </div>
+</footer>
+
+<script src="/blog.js"></script>
+<script src="/motion.js"></script>
+</body>
+</html>
