@@ -271,6 +271,31 @@
         "The vendors will keep raising prices and adding logins. The sensor will keep reading wrong until someone opens it.",
         "> If you cannot fix it, you do not own it."
       ]
+    },
+    {
+      "slug": "the-drive-you-cannot-buy",
+      "title": "The Drive You Cannot Buy",
+      "date": "2026-12-13",
+      "author": "Alexandre Vieira",
+      "summary": "Sony made an SSD nobody can buy, so a stranger designed one from scratch and open-sourced it. Meanwhile myQ wanted irrevocable rights to your garage camera footage. Repair is the new resistance.",
+      "tags": [
+        "self-host",
+        "hardware",
+        "ownership"
+      ],
+      "cover": "blog/images/the-drive-you-cannot-buy.jpg",
+      "draft": false,
+      "body": [
+        "A Sony Vaio P-Series laptop died because its SSD did. Not any SSD. A proprietary storage module in a shape and size no industry standard uses. No new-old-stock replacements exist. Used ones are rare and probably one failure away from the same fate. So an electronics hobbyist called Dosdude1 did the only thing left: he designed a completely custom replacement SSD from scratch, in KiCad, had the boards fabricated, checked every dimension against the original, and put the whole design on GitHub as vaio-ide-ssd. The laptop lives again, and now anyone with that machine can do the same.",
+        "That is repair as resistance. The vendor made a part you cannot buy, so the community made one. No permission, no entitlement login, no support article behind a paywall. A schematic, a bill of materials, and a machine that works because someone refused to let it die quietly.",
+        "## The footage",
+        "The same week, myQ, the company behind garage door openers, revised its terms of service after seeking \"irrevocable\" rights to users' footage. The previous terms forced users to allow their own camera footage to be used for AI training. It took public backlash to walk it back, and the word irrevocable is doing a lot of work in a sentence about your own garage.",
+        "Put the two stories side by side. One company made hardware you cannot replace without its blessing. Another made software that claims your own images forever. Both are the same move: take something you bought and turn it into something you rent, with clauses attached. The Vaio owner fought the first by building. The myQ users fought the second by reading the fine print and saying no.",
+        "## What I want",
+        "I want more vaio-ide-ssd stories and fewer irrevocable clauses. Not because garages are sacred, but because the direction is the same: the object you bought becomes a subscription to whoever holds the part, the firmware, or the terms. The fix is not political, it is practical. Learn the bus. Read the datasheet. Keep a spare board. Own at least one thing end to end, so you remember what it feels like when the machine answers to you.",
+        "The vendors will keep making parts you cannot buy and clauses you cannot refuse. The hobbyist will keep designing the replacement anyway.",
+        "> If you cannot fix it, you do not own it."
+      ]
     }
   ]
 }
