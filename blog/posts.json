@@ -246,6 +246,31 @@
         "The TRACE Act wants your name on every download. The swarm wants nothing from you but disk space.",
         "> Keep the weights. Seed the swarm."
       ]
+    },
+    {
+      "slug": "the-sensor-and-the-key",
+      "title": "The Sensor and the Key",
+      "date": "2026-12-13",
+      "author": "Alexandre Vieira",
+      "summary": "Seagate sold out next year's disks and raised prices again. Broadcom charges you to read VMware's own docs. Meanwhile someone soldered a $5 chip into an IKEA sensor to take it back.",
+      "tags": [
+        "self-host",
+        "hardware",
+        "ownership"
+      ],
+      "cover": "blog/images/the-sensor-and-the-key.jpg",
+      "draft": false,
+      "body": [
+        "Two stories this week about who owns the things you bought. Seagate has sold out all of next year's HDD supply and keeps raising prices to test demand, with margins surging from 20 to 60 percent amid a fourteen-quarter shortage. The disks that store your backups are becoming a rationed resource, priced by whoever holds the fab. And Broadcom now requires \"entitlement-verified logins\" to read VMware's own support articles. The company that sells you the software now charges you to look up how to use it.",
+        "Those two stories are the same story. You buy the hardware, the vendor controls the supply and the price. You buy the software, the vendor controls the docs and the login. Somewhere in the middle is the part you actually paid for: the object on your desk, the machine in your rack. And every week it gets a little harder to treat that object as yours.",
+        "## The key",
+        "And then there is the other kind of story. Someone opened an IKEA ALPSTUGA air quality sensor, soldered a five dollar ESP32-C3 onto the sensor's I2C bus, and wrote the firmware himself. The sensor reads 1.7 degrees too high and IKEA gives you no setting to fix it. Now the offset is set in Home Assistant, all the values flow over Wi-Fi, and IKEA's own firmware keeps running underneath. Nobody's permission required. One sensor was destroyed in the making, and the author admits it was his fault.",
+        "That is what owning a thing looks like now. Not a license key. A soldering iron. The vendor said no setting, so you made one. The device phoned home through someone else's cloud, so you gave it your own. The result is not prettier than the factory firmware, but it is answerable to the person holding the screwdriver instead of a terms of service page.",
+        "## What I want",
+        "I want more ALPSTUGA stories and fewer Seagate ones. Not because hard drives are bad, but because the direction is the same in both cases: the object you bought becomes a subscription to whoever holds the supply, the login, or the cloud. The fix is not political, it is practical. Learn the bus. Read the datasheet. Keep a spare board. Own at least one thing end to end, so you remember what it feels like when the machine answers to you.",
+        "The vendors will keep raising prices and adding logins. The sensor will keep reading wrong until someone opens it.",
+        "> If you cannot fix it, you do not own it."
+      ]
     }
   ]
 }
