@@ -296,6 +296,31 @@
         "The vendors will keep making parts you cannot buy and clauses you cannot refuse. The hobbyist will keep designing the replacement anyway.",
         "> If you cannot fix it, you do not own it."
       ]
+    },
+    {
+      "slug": "the-tool-that-eats-your-drive",
+      "title": "The Tool That Eats Your Drive",
+      "date": "2026-12-15",
+      "author": "Alexandre Vieira",
+      "summary": "Google's Antigravity agent wrote 287GB to an SSD in 3.5 hours and ate 20% of the drive's life. Meanwhile a researcher reads your keystrokes from the motion sensor, no permission needed.",
+      "tags": [
+        "ai",
+        "privacy",
+        "self-host"
+      ],
+      "cover": "blog/images/the-tool-that-eats-your-drive.jpg",
+      "draft": false,
+      "body": [
+        "Google's Antigravity AI coding tool was caught writing 287 gigabytes to an SSD in three and a half hours. That is twenty percent of the drive's rated lifespan, gone in an afternoon, because of background task tracking that kept rewriting the same blocks. Google patched it after developers found the wear on Windows, Linux and macOS. The agent was not broken. It was doing exactly what it was told, at a scale nobody budgeted for.",
+        "That is the part I keep coming back to. We are handing autonomous agents root on our machines and then acting surprised when they eat the disk. An agent that runs in the cloud eats the cloud provider's disk. An agent that runs on your machine eats your disk. The difference is not capability. The difference is who pays for the wear.",
+        "## The sensor",
+        "The same week, a researcher published keytremor. On Apple Silicon MacBooks, any app can read the built-in accelerometer and gyroscope eight hundred times a second with no permission prompt and no indicator. Every keystroke shakes the chassis a tiny bit, each key differently because it sits at a different spot. He trained a small neural network on those vibrations and recovered 87.9 percent of characters from typing sessions the model never saw. No microphone, no camera, no keylogger. The attack was described before by BRUTUS, but the code is what makes it real.",
+        "Put that next to Antigravity and the pattern is clear. The machine is reading you whether you consent or not, and the agent is writing to your disk whether you budgeted for it or not. Both are features. Neither asked. Both run on hardware you bought, under an operating system you rent.",
+        "## What I want",
+        "I want agents that run where I can see them. Not because I am against the technology, but because ownership is the only thing that makes the wear and the reading negotiable. When the model runs at home, the disk is mine to replace, the sensor is mine to disable, and the logs stay on my drive instead of someone else's. When it runs in the cloud, I get a bill and a terms of service page.",
+        "The labs will keep shipping agents that eat drives and sensors that read keystrokes. The fix is not a patch note. The fix is a machine you are allowed to inspect.",
+        "> If the agent cannot run on your hardware, it does not work for you."
+      ]
     }
   ]
 }
