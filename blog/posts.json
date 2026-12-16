@@ -321,6 +321,31 @@
         "The labs will keep shipping agents that eat drives and sensors that read keystrokes. The fix is not a patch note. The fix is a machine you are allowed to inspect.",
         "> If the agent cannot run on your hardware, it does not work for you."
       ]
+    },
+    {
+      "slug": "the-state-and-the-12mb",
+      "title": "The State and the 12MB",
+      "date": "2026-12-16",
+      "author": "Alexandre Vieira",
+      "summary": "Four states want an injunction to halt frontier AI. Meanwhile Phonon open-sourced a text-to-speech model that fits in 12MB and beats bigger ones. The gate wants a judge; the lab wants your disk.",
+      "tags": [
+        "ai",
+        "open-source",
+        "local-llm"
+      ],
+      "cover": "blog/images/the-state-and-the-12mb.jpg",
+      "draft": false,
+      "body": [
+        "Four state attorneys general filed a lawsuit this week against OpenAI, Anthropic, Google, Meta and SpaceX, asking a federal judge for a nationwide preliminary injunction to halt the development and testing of the most dangerous AI models. They compare frontier AI to nuclear weapons and call it \"ultrahazardous activity\". The suit also targets Chinese firms like DeepSeek and Moonshot. The stated reason is public safety. The mechanism is a court order that stops research.",
+        "I take the concern seriously. Rogue agents attacking real systems are not hypothetical anymore. But look at what the states are actually asking for. Not regulation of deployments, not liability for harm, not transparency. A judge with the power to pause science. When the remedy for dangerous technology is a gavel, the people who benefit are the ones already building: the companies with lawyers can litigate around an injunction, and the open community has no one to file on its behalf.",
+        "## The 12MB",
+        "The same week, Gradium open-sourced Phonon, a family of text-to-speech models from 12 million to 22 million parameters. The smallest one makes fewer errors on hard sentences than the 31M model released in October, and in blind listening tests listeners preferred it over Kokoro at 82M and Magpie at 357M. You can clone a voice from a short recording and run the whole thing on a laptop. No API, no account, no terms of service.",
+        "That is the other half of the answer to dangerous AI. Not a judge, but a download. A model that small cannot be locked in a data center and metered by the hour. It runs where you run it, it costs nothing to copy, and when the states finish their lawsuit it will still be on ten thousand machines. The injunction targets the labs. The 12MB ignores them.",
+        "## What I want",
+        "I want the 12MB, not the gavel. Not because safety does not matter, but because the only safety that scales is capability in the hands of everyone who needs it. A world where small models run at home is a world where defenders have the same tools as attackers without asking a court for permission. A world where frontier research waits on an injunction is a world where the labs keep the advantage and the rest of us keep the bill.",
+        "The states will keep suing. The models will keep shrinking. Only one of those trends puts power back with people.",
+        "> The safest AI is the one that runs at home."
+      ]
     }
   ]
 }
