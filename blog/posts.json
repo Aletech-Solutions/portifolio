@@ -346,6 +346,31 @@
         "The states will keep suing. The models will keep shrinking. Only one of those trends puts power back with people.",
         "> The safest AI is the one that runs at home."
       ]
+    },
+    {
+      "slug": "the-library-and-the-limits",
+      "title": "The Library and the Limits",
+      "date": "2026-12-17",
+      "author": "Alexandre Vieira",
+      "summary": "Anna's Archive, the world's largest open library, went offline under a mystery enforcement action. Google now limits search for signed-out users. The commons is being fenced; seed it anyway.",
+      "tags": [
+        "open-source",
+        "self-host",
+        "privacy"
+      ],
+      "cover": "blog/images/the-library-and-the-limits.jpg",
+      "draft": false,
+      "body": [
+        "Anna's Archive went offline this week. The world's largest open library, the mirror of every shadow library and academic repository rolled into one searchable index, its servers hit by a mystery enforcement action. Volunteers are backing it up and exploring long-term preservation. The site is down, but the copies are not. That is the point of an archive: when one node falls, the swarm keeps the record.",
+        "The same week Google announced it is limiting Search results for users who are not signed in. You used to be able to look something up and get an answer. Now the answer depends on whether you have an account, and the account depends on whether Google still wants you. Two stories, one direction: the commons is being fenced, and the fence has a login gate.",
+        "## The limits",
+        "Put Anna's Archive next to Google's signed-in search and the pattern is not hard to see. The library that held everything went dark under an enforcement action nobody can explain. The search engine that answered everyone now answers members only. Both are reactions to the same thing: information that cannot be metered. An archive you cannot shut down is a problem for whoever wants to charge for access. A search bar you cannot use without an account is a problem for whoever wants to count you.",
+        "I am not saying Anna's Archive is innocent. It mirrors books whose rights holders never agreed. I am saying the direction of travel matters more than any one library. When the default for knowledge becomes a subscription, the people who lose are the ones who cannot pay, and the people who win are the ones who already hold the gate.",
+        "## What I want",
+        "I want the swarm, not the gate. Not because every book should be free, but because a record that lives in ten thousand homes cannot be deleted by one enforcement action. Anna's Archive survived its own outage because volunteers seed it. Google's search will survive its limits because it has lawyers. Only one of those survives without permission.",
+        "The fences will keep going up. The copies will keep spreading. Seed what you can.",
+        "> A record in ten thousand homes cannot be deleted by one order."
+      ]
     }
   ]
 }
