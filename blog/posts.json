@@ -371,6 +371,31 @@
         "The fences will keep going up. The copies will keep spreading. Seed what you can.",
         "> A record in ten thousand homes cannot be deleted by one order."
       ]
+    },
+    {
+      "slug": "the-bill-and-the-lip-reader",
+      "title": "The Bill and the Lip Reader",
+      "date": "2026-12-18",
+      "author": "Alexandre Vieira",
+      "summary": "Meta's data center needs seven gas plants and Congress' new law to make utilities pay. Meanwhile GPT-6.3 Astra reads lips from video. The bill comes to you either way; own the machine that reads.",
+      "tags": [
+        "ai",
+        "privacy",
+        "ownership"
+      ],
+      "coverAlt": "",
+      "draft": false,
+      "body": [
+        "Meta's planned data center in rural Louisiana needs seven new gas-fired power plants. The utility Entergy wants to build them, and the Louisiana Public Service Commission approved it on Wednesday. Congress just passed a law called BAAJA that says data centers should pay for the infrastructure they force utilities to build, not the residents. The Sierra Club says the approval is unlawful under that law. One commissioner voted against it and said the evidence does not support compliance. This is the first test of whether a commission can actually enforce the new rules.",
+        "That is the bill. Seven gas plants, one data center, and a fight over who pays. The law exists because utilities were passing data center costs onto customers, and the customers are us. The question is not whether the technology is impressive. The question is whether the people near the plant get a say in the bill.",
+        "## The lip reader",
+        "The same week, GPT-6.3 Astra went viral for reading lips from video without audio. Users posted transcripts of couples arguing mid-game, guessed passwords from obscured footage, and reconstructed shredded documents. A reporter tested it on clips from Arrested Development and Succession, stripped the audio, and asked what was being said. The results were mixed but concerning. The model did live up to the hype on one thing: working out what someone wrote from pen movements alone, verbatim.",
+        "That is the reading. The machine is uncovering information you would rather keep private, and it does not need your permission. It needs a video file. Put the two stories together and the pattern is clear: the bill for the data center comes to you whether you live near the plant or not, and the model reads you whether you consent or not. Both are features. Neither asked.",
+        "## What I want",
+        "I want the reading to happen on my machine. Not because lip readers are sacred, but because ownership is the only thing that makes both negotiable. When the model runs at home, the video stays on my drive, the pen movements stay in my room, and the bill for the inference is electricity I already pay. When it runs in the cloud, I get a transcript and a terms of service page, and Entergy gets to build seven gas plants.",
+        "The utilities will keep building. The models will keep reading. Only one of those trends puts power back with people.",
+        "> If the model cannot run on your hardware, it reads you for free."
+      ]
     }
   ]
 }
