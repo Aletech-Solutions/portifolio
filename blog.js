@@ -17,6 +17,23 @@
     box.appendChild(t); host.appendChild(box);
   }
   function safeImg(src) { return typeof src === "string" && /^(?!\w+:|\/\/)[^\s"'<>]+$/.test(src) ? src : null; }
+  /* inline formatting: escape everything, then re-open `code`, **bold**, *italic*, [text](https://...) — same rules as scripts/build-posts.mjs */
+  function inline(text) {
+    var frag = document.createDocumentFragment();
+    var rest = String(text);
+    var re = /`([^`]+)`|\*\*([^*]+)\*\*|\*([^*]+)\*|\[([^\]]+)\]\((https:\/\/[^)\s"<>]+)\)/;
+    while (rest.length) {
+      var m = rest.match(re);
+      if (!m) { frag.appendChild(document.createTextNode(rest)); break; }
+      if (m.index > 0) frag.appendChild(document.createTextNode(rest.slice(0, m.index)));
+      if (m[1] !== undefined) frag.appendChild(el("code", "", m[1]));
+      else if (m[2] !== undefined) frag.appendChild(el("strong", "", m[2]));
+      else if (m[3] !== undefined) frag.appendChild(el("em", "", m[3]));
+      else { var a = el("a", "", m[4]); a.href = m[5]; a.rel = "noopener"; a.target = "_blank"; frag.appendChild(a); }
+      rest = rest.slice(m.index + m[0].length);
+    }
+    return frag;
+  }
 
   /* list on the home page */
   var list = document.getElementById("post-list");
@@ -73,9 +90,9 @@
         var mi = b.match(/^!\[([^\]]*)\]\(([^)\s]+)\)(?:\s*\|\s*(.*))?$/);
         if (mi && safeImg(mi[2])) { var fg = el("figure", "prose__fig"), fi = el("img"); fi.src = mi[2].replace(/^\/*/, "/"); fi.alt = mi[1]; fi.loading = "lazy"; fg.appendChild(fi); if (mi[3]) fg.appendChild(el("figcaption", "", mi[3])); body.appendChild(fg); }
         else if (b.indexOf("```") === 0) { var pre = el("pre"), code = el("code", "", b.replace(/^```[^\n]*\n?/, "").replace(/\n?```\s*$/, "")); pre.appendChild(code); pre.tabIndex = 0; body.appendChild(pre); }
-        else if (b.indexOf("## ") === 0) body.appendChild(el("h2", "", b.slice(3)));
-        else if (b.indexOf("> ") === 0) body.appendChild(el("blockquote", "", b.slice(2)));
-        else body.appendChild(el("p", "", b));
+        else if (b.indexOf("## ") === 0) { var h2 = el("h2"); h2.appendChild(document.createTextNode(b.slice(3))); body.appendChild(h2); }
+        else if (b.indexOf("> ") === 0) { var bq = el("blockquote"); bq.appendChild(inline(b.slice(2))); body.appendChild(bq); }
+        else { var pEl = el("p"); pEl.appendChild(inline(b)); body.appendChild(pEl); }
       });
       art.appendChild(body);
     }).catch(function () {
