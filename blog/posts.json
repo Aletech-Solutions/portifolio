@@ -408,7 +408,7 @@
         "open-source",
         "ownership"
       ],
-      "coverAlt": "",
+      "cover": "blog/images/the-gpu-and-the-archive.jpg",
       "draft": false,
       "body": [
         "A lone Valve developer released a Vulkan update for AMD GPUs that are fifteen years old. Select Radeon HD 7000 and RX 200 cards now make better use of their limited VRAM and get a cache sync bug fix. No company roadmap, no product launch, no press release. One person looked at old hardware nobody else was maintaining and made it work again.",
