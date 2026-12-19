@@ -396,6 +396,31 @@
         "The utilities will keep building. The models will keep reading. Only one of those trends puts power back with people.",
         "> If the model cannot run on your hardware, it reads you for free."
       ]
+    },
+    {
+      "slug": "the-gpu-and-the-archive",
+      "title": "The GPU and the Archive",
+      "date": "2026-12-19",
+      "author": "Alexandre Vieira",
+      "summary": "A lone Valve dev revived a 15-year-old AMD GPU with a Vulkan update. Meanwhile a PBS station lost 50TB when its cloud provider ghosted it. One person kept hardware alive; another trusted the cloud.",
+      "tags": [
+        "self-host",
+        "open-source",
+        "ownership"
+      ],
+      "coverAlt": "",
+      "draft": false,
+      "body": [
+        "A lone Valve developer released a Vulkan update for AMD GPUs that are fifteen years old. Select Radeon HD 7000 and RX 200 cards now make better use of their limited VRAM and get a cache sync bug fix. No company roadmap, no product launch, no press release. One person looked at old hardware nobody else was maintaining and made it work again.",
+        "That is the other half of the story. The same week, a PBS station lost access to fifty terabytes of data because its cloud service provider ghosted it. The station had paid for storage it could not reach. The provider did not delete the data, but it also did not answer. Fifty terabytes of public broadcasting, held hostage by a contract nobody read closely enough.",
+        "## The update",
+        "Put the two stories side by side and the pattern is not hard to see. One developer kept hardware alive that the vendor had abandoned. One institution trusted a provider that stopped answering. Both are reactions to the same thing: infrastructure you do not control. A GPU driver you can patch yourself is a problem for whoever wanted to sell you a new card. Fifty terabytes in a cloud you cannot reach is a problem for whoever wanted to bill you for storage.",
+        "I am not saying the cloud is always wrong. I am saying the direction of travel matters more than any one provider. When the default for infrastructure becomes a subscription, the people who lose are the ones who cannot reach their own data, and the people who win are the ones who already hold the contract.",
+        "## What I want",
+        "I want the lone developer, not the ghosted provider. Not because clouds are sacred, but because ownership is the only thing that makes both negotiable. When the driver runs on my machine, the GPU is mine to patch, the VRAM is mine to manage, and the update comes from someone who cared enough to ship it. When the data lives in a cloud I cannot reach, I get a bill and a support ticket that goes nowhere.",
+        "The vendors will keep shipping cards you cannot use without new drivers. The providers will keep ghosting stations that cannot leave. Only one of those trends puts power back with people.",
+        "> If you cannot patch it, you do not own it."
+      ]
     }
   ]
 }
