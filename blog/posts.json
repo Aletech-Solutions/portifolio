@@ -421,6 +421,31 @@
         "The vendors will keep shipping cards you cannot use without new drivers. The providers will keep ghosting stations that cannot leave. Only one of those trends puts power back with people.",
         "> If you cannot patch it, you do not own it."
       ]
+    },
+    {
+      "slug": "the-block-and-the-chip",
+      "title": "The Block and the Chip",
+      "date": "2026-12-20",
+      "author": "Alexandre Vieira",
+      "summary": "Anthropic will block public pretraining research while keeping its internal models uncapped, so someone published a script to block Anthropic's traffic. Meanwhile AMD ran a 763B model on one chip.",
+      "tags": [
+        "ai",
+        "open-source",
+        "ownership"
+      ],
+      "cover": "blog/images/the-block-and-the-chip.jpg",
+      "draft": false,
+      "body": [
+        "Anthropic announced that starting with its next Opus model it will block public users from conducting LLM pretraining research. Data, tokenizers, architectures, optimizers, scaling, all capped for everyone except Anthropic's own internal research models. The company calls it expanding safeguards. The community called it what it is: a lab reserving the right to experiment while the rest of us watch through a one-way mirror.",
+        "So someone published robotic, an open-source script that blocks Anthropic's known source networks with nftables or Cloudflare. It hit the front page of Hacker News with five hundred points. The README says public builders should not have to donate code, research, benchmarks, or prose to a lab that restricts public AI R&D while keeping its own models unrestricted. That is not a workaround. That is a statement.",
+        "## The chip",
+        "The same week, AMD announced it ran DeepSeek's 763-billion-parameter Flash model on a single 192GB Ryzen AI Max+ PRO chip by keeping a 135GB lookup table on an SSD and hitting up to 32 tokens per second with a drafter. One machine. One person's desk. A model that size used to need a rack. Now it fits in a box you can carry.",
+        "Put the two stories side by side and the pattern is not hard to see. One lab wants to decide who gets to research. One chip proves the hardware no longer needs permission. Both are reactions to the same thing: intelligence that used to be a service is becoming a thing you own. The block targets what you can ask. The chip targets what you can run.",
+        "## What I want",
+        "I want the chip, not the block. Not because Anthropic is wrong to guard its research, but because ownership is the only thing that makes both negotiable. When the model runs at home, the pretraining data is mine to study, the weights are mine to inspect, and the block list is a file I can delete. When the model lives in a lab, I get an API and a terms of service page.",
+        "The labs will keep capping what public users can do. The chips will keep shrinking what we need them for. Only one of those trends puts power back with people.",
+        "> If the lab can block your research, it does not belong to you."
+      ]
     }
   ]
 }
